@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 5. Playground и платформы — Модуль 1 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="index.html">Модуль 1</a>
+      <a href="lesson-5.html" aria-current="page">Урок 5</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 1</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 5</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 1 · Урок 5 из 6</p>
+        <h1 class="lesson-title">Погружение в Playground и другие платформы</h1>
+        <p class="lesson-intro">
+          Официальный Playground от OpenAI, сторонние веб-интерфейсы с несколькими моделями и опыт общения через Telegram — плюсы, минусы и на что смотреть при выборе.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>OpenAI Playground</h2>
+        <p>
+          <strong>Playground</strong> — официальная площадка OpenAI для экспериментов с моделями: можно менять промпты, температуру, лимит токенов и сразу видеть ответ.
+          Минус для пользователей из ряда регионов: часто нужен VPN и аккаунт OpenAI.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/KW7XrDMtLpLbBZlMHkFL/0.png" alt="Интерфейс OpenAI Playground" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p><strong>Как пользоваться:</strong> опирайтесь на урок 3 о структуре промпта; в Playground удобно сравнивать влияние температуры и других параметров на одном и том же запросе.</p>
+
+        <h2>Агрегаторы и альтернативные веб-интерфейсы</h2>
+        <p>
+          Существуют сервисы, где в одном окне доступны <strong>несколько моделей</strong> (разные поставщики и версии), иногда — готовые пресеты промптов.
+          Для пользователей из России такие площадки иногда проще с точки зрения доступа, но всегда читайте условия: какая модель реально вызывается, как хранятся логи, сколько стоит подписка.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FyruzCSziV2ke9S48Prtu%2Fimage.png?alt=media&token=84cab17c-5112-4155-beaf-8d59180f71e9" alt="Пример интерфейса сервиса с выбором моделей" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>
+          У многих сервисов есть несколько тарифов: бесплатный уровень для знакомства и платные планы с расширенными лимитами и более новыми моделями.
+          Выбирайте площадку по своим задачам и бюджету; не передавайте в чат конфиденциальные данные без необходимости.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F8m9IPJzHahzQt0IskFQs%2Fimage.png?alt=media&token=cd084faf-1c5d-4485-90f0-3b5f21a97c71" alt="Пример страницы тарифов" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>ChatGPT и другие модели в Telegram</h2>
+        <p>
+          Популярны боты, где можно писать запросы без отдельного сайта. Типичные ограничения:
+        </p>
+        <ul class="lesson-list">
+          <li><strong>Лимиты:</strong> например, N запросов в час — возможны задержки.</li>
+          <li><strong>Качество интеграции:</strong> у разных ботов разная стабильность; это не официальный клиент OpenAI.</li>
+          <li><strong>Версия модели:</strong> часто неочевидно, какая именно модель отвечает; уточняйте в описании бота или у разработчика.</li>
+        </ul>
+        <p>
+          Если сервис предлагает Telegram-бота, ищите явное указание <strong>выбора модели</strong>, понятные лимиты и способ оплаты/тарифа. Не используйте сомнительные боты для персональных или платёжных данных.
+        </p>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>
+            Подведём итог: Playground — эталон для экспериментов с API OpenAI; агрегаторы и боты — про удобство и доступность, но требуют внимания к безопасности и прозрачности условий.
+            Обмен опытом — в <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">группе Фиджитал Центра</a>.
+          </p>
+        </aside>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="lesson-4.html">← Урок 4</a>
+          <a class="btn btn-primary" href="lesson-6.html">Урок 6 →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

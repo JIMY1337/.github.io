@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 2. Практический гид по контенту — Модуль 2 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="../module-1/index.html">Модуль 1</a>
+      <a href="index.html">Модуль 2</a>
+      <a href="lesson-2.html" aria-current="page">Урок 2</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 2</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 2</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 2 · Урок 2 из 4</p>
+        <h1 class="lesson-title">Практический гид по созданию контента</h1>
+        <p class="lesson-intro">
+          Как превратить ChatGPT в рабочий инструмент копирайтера: чёткие инструкции, творческие ограничения, few-shot и разбор статьи про удалённую работу.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>Практические советы</h2>
+        <p>Чем конкретнее бриф, тем полезнее черновик: продукт, ЦА, сообщение, формат, ограничения по длине и тону.</p>
+
+        <p class="lesson-subhead">Плохой пример</p>
+        <p><em>«Напиши рекламный текст для нового продукта».</em></p>
+        <aside class="lesson-callout lesson-callout--info" role="note">
+          <p>Слишком общо: нет ни продукта, ни аудитории, ни стиля — модель вынуждена фантазировать вслепую.</p>
+        </aside>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FZNZjvYXxmoSdQSZcYYtp%2Fimage.png?alt=media&token=f5cfef73-2628-4775-af31-9590f710ac40" alt="Ответ на слишком общий промпт" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <p class="lesson-subhead">Хороший пример</p>
+        <p>
+          <em>«Напиши убедительный рекламный текст для нашего нового веганского шампуня. Он 100% органический, не тестируется на животных и разработан для чувствительной кожи.
+          Целевая аудитория — люди 20–35 лет, заботящиеся о здоровье и экологии. Тон — энергичный и вдохновляющий, акцент на натуральности».</em>
+        </p>
+        <aside class="lesson-callout lesson-callout--info" role="note">
+          <p>Есть свойства товара, ЦА и тон — модель получает достаточно контекста.</p>
+        </aside>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FbANkmEjlfvdscvzBoaew%2Fimage.png?alt=media&token=7f4f376e-5d55-4903-9c55-051401679daf" alt="Ответ на детальный промпт" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <p class="lesson-subhead">Ещё сильнее: роль и сценарий</p>
+        <p>
+          <em>«Возьми на себя роль копирайтера блога о веганском уходе. Напиши убедительный пост о нашем новом веганском шампуне…»</em> (те же факты и ЦА, что выше).
+        </p>
+        <aside class="lesson-callout lesson-callout--info" role="note">
+          <p>Роль задаёт голос бренда и ожидания по стилю.</p>
+        </aside>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FEeVCNtiNU5OFV8QOrka6%2Fimage.png?alt=media&token=4ee78a4f-0dd3-44ea-90a3-e46d80365bc7" alt="Пост с ролью копирайтера" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FcSUlhiCpyeP0sskFNYEN%2Fimage.png?alt=media&token=5d2311c6-5451-4f0b-b3dc-085f6b3dec76" alt="Продолжение поста" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>Творческие ограничения</h2>
+        <p>Ограничения стимулируют нестандарт: только активный залог, ключевые слова, аллитерации, рифма.</p>
+        <p>
+          Пример: <em>«Создай рекламный текст для нового смартфона, используя аллитерации и рифму. Фокус: процессор, аккумулятор, камера».</em>
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FOk63XNoQ8eI5Lhz3QeF0%2Fimage.png?alt=media&token=e713b635-5efd-48ff-8bba-69fd1152e02e" alt="Рекламный текст с аллитерациями" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>Обучение на примерах (few-shot)</h2>
+        <p>Сначала покажите 2–3 эталонные фразы в нужном стиле, затем основную задачу — так проще попасть в «гиперболический маркетинг» или другой тон.</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2Fc8V5OWT2zRJwjZbrITXT%2Fimage.png?alt=media&token=d3a83c4d-f644-4782-814d-290358284e50" alt="Гиперболический рекламный текст" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>Реальные кейсы (обобщённо)</h2>
+        <ul class="lesson-list">
+          <li>Копирайтер в агентстве: массовая генерация слоганов с последующим отбором и доработкой.</li>
+          <li>Контент-менеджер в IT-компании: черновики статей для блога, больше времени на стратегию.</li>
+          <li>Студия копирайтинга: ИИ для первых черновиков, люди — за редакцию и смысл.</li>
+        </ul>
+
+        <h2>Практика: статья о удалённой работе</h2>
+        <p><strong>ЦА:</strong> работники умственного труда, которые рассматривают переход на удалёнку.</p>
+        <p><strong>Структура:</strong> введение → преимущества → проблемы и решения → советы → заключение.</p>
+        <p>
+          Промпт на план (сокращённо по смыслу): детальный план статьи с подпунктами под каждый раздел, ориентир — люди, переходящие на удалённую работу.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FRfwQcaMV81KM0vH1q4kf%2Fimage.png?alt=media&token=faaca87f-c793-4db2-bb00-7809844b6f1f" alt="План статьи" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Затем: развить пункты, добавить примеры и статистику, связный язык, объём 2000–3000 знаков.</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FiJRnWN3BL01Dtd1qB74X%2Fimage.png?alt=media&token=c4a0bf58-7be4-41b8-b670-a67f00ab34fc" alt="Развёрнутый текст" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Заголовки: <em>«Придумай 10 вариантов заголовков для статьи о преимуществах удалённой работы».</em></p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FLpKuzJgF3tNJxBOvHS97%2Fimage.png?alt=media&token=36aa8ad8-dc63-475f-ab0d-6d609b098dab" alt="Варианты заголовков" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Итог — быстрый черновик: остаётся ваша редактура и личные выводы.</p>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>
+            ChatGPT не заменяет копирайтера целиком, но ускоряет черновики и идеи, оставляя время на смысл, факты и голос бренда.
+          </p>
+        </aside>
+
+        <section class="lesson-practice lesson-body" style="margin-top: 2rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem;">
+          <h2>Практическое задание</h2>
+          <ol class="lesson-list">
+            <li>Выберите продукт или услугу.</li>
+            <li>Сформулируйте бриф для ChatGPT: свойства, ЦА, тон.</li>
+            <li>Сгенерируйте текст, отредактируйте вручную.</li>
+            <li>При необходимости запросите альтернативные варианты и смешайте удачные фрагменты.</li>
+          </ol>
+        </section>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="lesson-1.html">← Урок 1</a>
+          <a class="btn btn-primary" href="lesson-3.html">Урок 3 →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

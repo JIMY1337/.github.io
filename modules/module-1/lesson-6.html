@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 6. Плагины и API — Модуль 1 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="index.html">Модуль 1</a>
+      <a href="lesson-6.html" aria-current="page">Урок 6</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 1</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 6</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 1 · Урок 6 из 6</p>
+        <h1 class="lesson-title">Плагины для ИИ и работа через API</h1>
+        <p class="lesson-intro">
+          Расширения возможностей ChatGPT: плагины в экосистеме OpenAI и программный доступ через API — для автоматизации и своих приложений.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>Плагины для ChatGPT</h2>
+        <p>
+          Плагины подключают к диалогу внешние инструменты: код, PDF, поиск, путешествия, таблицы и т.д. Состав плагинов меняется; ниже — типичный набор, который встречался в период бета-тестирования маркетплейса OpenAI.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/Wg7LVbLdmykOW7ezB6F3/0.png" alt="Маркетплейс плагинов OpenAI" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <ol class="lesson-list">
+          <li><strong>Noteable:</strong> блокноты Python, SQL, Markdown для данных и визуализаций.</li>
+          <li><strong>Prompt Perfect:</strong> уточнение формулировок запросов.</li>
+          <li><strong>Wolfram:</strong> вычисления и знания через Wolfram|Alpha.</li>
+          <li><strong>ChatWithPDF:</strong> вопросы к PDF и документам по ссылке.</li>
+          <li><strong>Speak:</strong> помощь с формулировками на других языках.</li>
+          <li><strong>ScholarAI:</strong> поиск по научным публикациям.</li>
+          <li><strong>Link Reader:</strong> чтение веб-страниц, PDF, презентаций и др.</li>
+          <li><strong>KAYAK:</strong> поиск по перелётам, отелям, аренде авто.</li>
+          <li><strong>KeyMate.AI Search:</strong> поиск по вебу.</li>
+          <li><strong>AskYourPDF:</strong> работа с PDF-документами.</li>
+          <li><strong>WebPilot:</strong> просмотр URL и черновики статей.</li>
+          <li><strong>Expedia:</strong> идеи для поездок.</li>
+          <li><strong>Zapier:</strong> связка с тысячами приложений.</li>
+          <li><strong>Show Me:</strong> диаграммы в чате.</li>
+          <li><strong>VoxScript:</strong> YouTube, финансовые данные, поиск.</li>
+          <li><strong>Video Insights:</strong> работа с видеоплатформами.</li>
+        </ol>
+        <p>
+          Отдельно существуют <strong>расширения для браузера</strong> и дополнения к офисным приложениям. В <strong>Google Таблицах</strong> можно открыть меню расширений → дополнения → установить дополнения и найти интеграции с ИИ по запросу «ChatGPT» или «AI».
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/DjoCa1b1XwFsxBPGwSQ4/1.png" alt="Меню расширений в Google Таблицах" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/dN2iwbbj2yioZDtISBT4/2.png" alt="Установка дополнений" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/FQsq4qG2caMNCMmhqgCH/3.png" alt="Маркетплейс дополнений" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/UiSSNoR5IxUHnmZlzBAn/4.png" alt="Поиск дополнений по запросу ChatGPT" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>API для работы с ChatGPT</h2>
+        <p>
+          <strong>API</strong> (интерфейс программирования приложений) позволяет вызывать модели из вашего кода: сайты, боты, внутренние сервисы. Обмен идёт по HTTP; поддержка есть в большинстве языков программирования.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/1WgVwqVFJgHbsjyMgsuf/5.png" alt="Схема работы с API" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>
+          У OpenAI есть <a href="https://platform.openai.com/docs" rel="noopener noreferrer" target="_blank">документация по API</a>: запросы, ответы, параметры модели, лимиты и биллинг.
+          Для работы нужны базовые навыки программирования; при необходимости привлекайте разработчика.
+        </p>
+        <p>
+          Некоторые <strong>посреднические сервисы</strong> предлагают собственный API поверх нескольких моделей — удобно для единого ключа и биллинга, но сравнивайте цены, SLA и политику данных с прямым подключением к OpenAI.
+        </p>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>
+            Плагины и API расширяют ChatGPT за пределы «просто чата»: исследования, автоматизация, продукты под ключ.
+            Дальше — <a href="review.html">вопросы для самопроверки и заключение модуля</a>.
+          </p>
+        </aside>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="lesson-5.html">← Урок 5</a>
+          <a class="btn btn-primary" href="review.html">Итоги модуля →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

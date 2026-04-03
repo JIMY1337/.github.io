@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 1. Персонализация контента — Модуль 2 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="../module-1/index.html">Модуль 1</a>
+      <a href="index.html">Модуль 2</a>
+      <a href="lesson-1.html" aria-current="page">Урок 1</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 2</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 1</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 2 · Урок 1 из 4</p>
+        <h1 class="lesson-title">Персонализация контента под целевую аудиторию</h1>
+        <p class="lesson-intro">
+          Как направлять ChatGPT, чтобы тексты звучали уместно для детей, студентов, экспертов и других аудиторий — без жёсткого «алгоритма», но с опорой на принципы.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>1. Понимание аудитории</h2>
+        <p>
+          Кому текст? Какой уровень подготовки? Что уже знают о теме? Ответы задают рамку для промпта.
+          Пример: статья о климате для школьников — проще язык, опоры на известные факты.
+        </p>
+        <p>
+          Шаблон: «Напиши текст в форме … для аудитории … по теме …». Например:
+          «Создай текст для email-рассылки для продвижения курса по физике, ориентированный на студентов-гуманитариев, которые хотят расширить свои знания».
+        </p>
+        <div class="lesson-figure-row">
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FmvTGcyZlCZgoYvrg8oDF%2Fimage.png?alt=media&token=5754dd15-96b3-42e9-aa55-54719a1c2151" alt="Пример ответа: часть 1" width="800" height="600" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F6ShCVo3782gwwF6BP7X6%2Fimage.png?alt=media&token=49af352a-bf1b-47ef-a572-d92d1990bf14" alt="Пример ответа: часть 2" width="800" height="600" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+
+        <h2>2. Персонализация стиля и тона</h2>
+        <p>
+          Уточняйте стиль: дружелюбный для молодой аудитории, формальный для академической.
+          Промпт: «Напиши текст в стиле … / используй … тон». Пример: «Создай письмо благодарности партнёру по бизнесу в официальном и уважительном тоне».
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FICmq0topQo5RLwRw7weC%2Fimage.png?alt=media&token=47020d08-1469-4f43-bc02-0dc9b4e93c99" alt="Официальное письмо благодарности" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>3. Примеры и аналогии</h2>
+        <p>
+          Сложные идеи проще объяснять через образы: гравитация — яблоко, нейросеть — библиотека, алгоритм — готовка обеда.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F05sVWiJKpLZFdDPJldKv%2Fimage.png?alt=media&token=23ff2f96-17a2-4500-ad9c-a200549e81e4" alt="Объяснение с аналогией" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>4. Понятный язык</h2>
+        <p>
+          Попросите упростить или, наоборот, усложнить уровень: «Переформулируй описание принципа работы квантового компьютера так, чтобы его мог понять ученик средней школы».
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FuWjtmHxu0AhUUSz6P0vC%2Fimage.png?alt=media&token=847c8fed-727d-4267-a328-85af3c10cca9" alt="Упрощённое объяснение" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>5. Обратная связь и улучшение</h2>
+        <p>
+          Комментарии читателей — сигнал подкрутить сложность, добавить примеры или сменить тон в следующих итерациях с моделью.
+        </p>
+
+        <h2>6. Продолжение и инструкции</h2>
+        <p>
+          Можно начать фрагмент и попросить продолжить («Здоровое питание включает в себя…») или сразу дать инструкцию («Напиши статью о здоровом питании для студентов колледжа»).
+          Второй путь обычно даёт более управляемый результат.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F4I0n1ZjlbS229hlS7CGE%2Fimage.png?alt=media&token=f21ab542-f158-4a89-ad02-e6d622bb0ce8" alt="Ответ на запрос в режиме инструкции" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <div class="lesson-figure-row">
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2Fapk0m7z7BvZ6XZmgRUTt%2Fimage.png?alt=media&token=e0fa07d4-5a6f-460a-9307-075042422b6d" alt="Продолжение: часть 1" width="800" height="450" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F7PgyikzV0cmh1wf4ijYe%2Fimage.png?alt=media&token=d7e80f59-eea3-447a-a2d7-15b4a762870c" alt="Продолжение: часть 2" width="800" height="450" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+
+        <h2>7. Оценка и редактирование</h2>
+        <p>
+          Проверяйте факты и термины. Можно попросить модель критиковать свой же черновик, затем внести правки по списку.
+          Пример: «Оцени сгенерированный тобой текст о здоровом питании и предложи, что можно улучшить» → затем «Исправь текст на основе предложенных улучшений».
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FQ7d5aZ9U1Ftuelg6kJAR%2Fimage.png?alt=media&token=315995f0-61e3-4ce5-a2b6-2248ad49e508" alt="Самооценка текста моделью" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>
+            Персонализация под аудитории — навык, который растёт с практикой. Сочетайте ясные промпты, понимание читателя и готовность экспериментировать.
+            Вопросы — в <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">группе Фиджитал Центра</a>.
+          </p>
+        </aside>
+
+        <section class="lesson-practice lesson-body" style="margin-top: 2rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem;">
+          <h2>Практическое задание: «Оператор связи»</h2>
+          <p>Цель — потренировать адаптацию текста под разные аудитории.</p>
+          <ol class="lesson-list">
+            <li>Выберите <strong>три разные целевые аудитории</strong> (например, младшие школьники, студенты, преподаватели).</li>
+            <li>Выберите <strong>одну тему</strong> для всех трёх (например, «как работают ракеты» или «здоровое питание»).</li>
+            <li>Сгенерируйте вариант текста для каждой аудитории: разный тон, примеры, сложность.</li>
+            <li>Проведите <strong>самооценку и правки</strong>; при необходимости уточните промпты.</li>
+            <li>По желанию обменяйтесь черновиками с коллегами и соберите обратную связь.</li>
+          </ol>
+          <p>Цель — учиться, а не получить идеальный текст с первого раза.</p>
+        </section>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="index.html">← Оглавление модуля</a>
+          <a class="btn btn-primary" href="lesson-2.html">Урок 2 →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

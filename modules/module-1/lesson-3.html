@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 3. Промпты — Модуль 1 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="index.html">Модуль 1</a>
+      <a href="lesson-3.html" aria-current="page">Урок 3</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 1</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 3</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 1 · Урок 3 из 6</p>
+        <h1 class="lesson-title">Промпты, или как общаться с ИИ</h1>
+        <p class="lesson-intro">
+          Разбираем, что такое промпт, как его составлять и чем полезен prompt-engineering — на примерах и одном маркетинговом кейсе.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>Что такое промпт?</h2>
+        <p>
+          <strong>Промпт</strong> в работе с ChatGPT — это вводная фраза или инструкция, с которой вы запускаете диалог или задачу.
+          Он задаёт контекст и направление: от него сильно зависит качество ответа.
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/ZsM7JJWdKMf8FjYtygMv/0.png" alt="Схема: промпт как стартовая точка" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>
+          Удобная метафора: ChatGPT — машинист, а промпт — станция отправления; дальнейшие сообщения — «путевые точки» маршрута.
+        </p>
+        <p>
+          Промпт может быть простым вопросом («Что такое квантовая физика?») или сложной конструкцией со стилем
+          («Опиши квантовую физику, как если бы ты был автором детской книги») — тогда модель упростит язык и тон:
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/OQqMhSSiTxS0YD1Vbd0G/1.png" alt="Сравнение ответов на разные формулировки" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>
+          Помните: модель учитывает <strong>весь предыдущий контекст</strong> диалога, не только последнюю реплику.
+        </p>
+
+        <h2>Как писать промпты?</h2>
+        <p>Базовые элементы структуры:</p>
+        <ul class="lesson-list">
+          <li><strong>Тема:</strong> о чём запрос — чтобы сузить фокус.</li>
+          <li><strong>Роль:</strong> кем должен «быть» ИИ (юрист, аналитик, копирайтер…).</li>
+          <li><strong>Формат:</strong> список, эссе, диалог, таблица и т.д.</li>
+          <li><strong>Ограничения:</strong> объём, уровень сложности, запреты.</li>
+        </ul>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/WLTdIbuSNstnNMiPE7hx/image.png" alt="Структура промпта" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Дополнительные советы:</p>
+        <ul class="lesson-list">
+          <li><strong>Конкретика:</strong> чем точнее задача, тем предсказуемее полезный результат.</li>
+          <li><strong>Информационно богатый запрос:</strong> вместо «что такое квантовая физика» — «в чём основные принципы квантовой механики и чем они отличаются от классики?».</li>
+          <li><strong>Эксперименты:</strong> пробуйте разные формулировки и смотрите, как меняется ответ.</li>
+        </ul>
+        <p>Не каждый промпт сработает идеально с первого раза — это нормальный процесс практики.</p>
+
+        <h2>Prompt-engineering</h2>
+        <p>
+          <strong>Prompt-engineering</strong> (инженерия промптов) — осознанная доработка формулировок, чтобы повысить качество и релевантность ответов.
+          Вместо размытого «напиши историю» лучше задать длину, жанр, героя и финал:
+        </p>
+        <figure class="lesson-figure">
+          <img src="https://content.gitbook.com/content/wImEff4lsN1NRsCNByAQ/blobs/ZK8JwNHI4C1CWWCBFHjf/4.png" alt="Prompt-engineering" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FyudYCumGLo8G2LEAU9D6%2F2025-04-23_17-37-10.png?alt=media&token=6f1fa5f0-ca8f-4984-aa3d-f8dabea39076" alt="Пример детального промпта и ответа" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>
+          В инженерии промптов используют и цепочки запросов, и другие техники — подробнее можно разобрать в отдельном занятии.
+        </p>
+
+        <h2>Создаём первый промпт: кейс</h2>
+        <p><strong>Ситуация:</strong> вы маркетолог, товары для дома на маркетплейсе; нужна рекламная кампания.</p>
+        <ol class="lesson-list">
+          <li><strong>Идея:</strong> сократить время на исследование рынка.</li>
+          <li><strong>Анализ:</strong> ниша — товары для дома; площадка — маркетплейсы; ЦА — женщины 30–40 лет.</li>
+          <li><strong>Формат:</strong> исследование пунктами, тенденции на 2025 год, в конце вывод для нашей компании.</li>
+          <li><strong>Роль:</strong> опытный маркетолог.</li>
+          <li><strong>Промпт:</strong> «Выступи в роли опытного маркетолога, которому нужно провести исследование состояния рынка маркетплейсов на 2025 год. По пунктам выдели ключевые тенденции, в конце напиши вывод, как применить это к компании, которая продаёт товары для дома, целевая аудитория — женщины 30–40 лет».</li>
+        </ol>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FglkUVk7bmV44R3l4DoeJ%2F2025-04-23_18-51-14.png?alt=media&token=0c06ea7f-8524-4243-9b8d-e0a80521451d" alt="Ответ модели на маркетинговый промпт" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FG8R6IIcLXojIDCe1OZky%2F2025-04-23_18-51-57.png?alt=media&token=9ca893b1-598b-4292-8a53-a966e55901c6" alt="Продолжение ответа" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p><strong>Тестирование:</strong> при необходимости уточняйте промпт, пока результат не станет достаточно полезным.</p>
+
+        <h2>Противоречивые инструкции</h2>
+        <p>Модель может получить взаимоисключающие указания. Тогда она «сглаживает» конфликт и иногда угадывает не то, что вам нужно.</p>
+        <ul class="lesson-list">
+          <li><strong>Проверяйте формулировки</strong> на внутренние противоречия и переформулируйте.</li>
+          <li><strong>Учитывайте «угождение»:</strong> модель стремится дать полезный ответ и может «додумать» под ваш запрос.</li>
+        </ul>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>
+            На этом уроке — база промптов, структура и prompt-engineering на практике. Попробуйте составить свой промпт под свою задачу.
+            Обсуждение заданий — в <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">группе Фиджитал Центра ВКонтакте</a>.
+          </p>
+        </aside>
+
+        <section class="lesson-practice lesson-body" style="margin-top: 2rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem;">
+          <h2>Практическое задание</h2>
+          <p><strong>Задача:</strong> выберите актуальную для вас задачу и напишите свой промпт, применяя принципы prompt-engineering.</p>
+          <p><strong>Инструкция:</strong></p>
+          <ol class="lesson-list">
+            <li>Выберите тему или задачу для ChatGPT.</li>
+            <li>Сформулируйте промпт с темой, ролью, форматом, аудиторией и ограничениями.</li>
+            <li>Попробуйте в том числе намеренно противоречивые инструкции и сравните ответы.</li>
+          </ol>
+          <p class="lesson-subhead">Пример</p>
+          <p><em>Задача:</em> статья о трендах ИИ для блога о технологиях.</p>
+          <p><em>Промпт:</em> «Ты — техножурналист, специализирующийся на ИИ. Напиши информативную статью для блога о последних тенденциях в области ИИ. Аудитория — широкая, без глубокой экспертизы. Около 500 слов».</p>
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FsqTguVIq2q4ucencjLi8%2Fimage.png?alt=media&token=e2841b03-d5bf-4ea9-980b-0cdc007fb4d0" alt="Пример ответа на промпт про статью" width="800" height="450" loading="lazy" decoding="async" />
+          </figure>
+        </section>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="lesson-2.html">← Урок 2</a>
+          <a class="btn btn-primary" href="lesson-4.html">Урок 4 →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

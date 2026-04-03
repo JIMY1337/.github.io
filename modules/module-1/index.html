@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Модуль 1. Вводный модуль — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="module-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="index.html" aria-current="page">Модуль 1</a>
+      <a href="../module-2/index.html">Модуль 2</a>
+    </nav>
+  </header>
+
+  <main class="module-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Модуль 1</span>
+    </nav>
+
+    <article class="module-article">
+      <header class="module-header">
+        <p class="lesson-meta">Вводный курс · ChatGPT</p>
+        <h1 class="module-title">Модуль №1: Вводный модуль</h1>
+      </header>
+
+      <div class="module-intro lesson-body">
+        <p>
+          Добро пожаловать в <strong>первый блок</strong> нашего углублённого курса об общении и работе с моделью искусственного интеллекта — <strong>ChatGPT</strong>.
+          В этом блоке — <strong>шесть</strong> уроков: введение и отличие от поисковиков, доступ из России, промпты и prompt-engineering, параметры моделей,
+          платформы (<strong>OpenAI Playground</strong> и другие веб-интерфейсы), плагины и API. В конце — вопросы для самопроверки и заключение.
+        </p>
+        <p>
+          Этот блок создан для всех, кто хочет узнать больше об AI и применять его в проектах, учёбе или работе.
+          Будь вы программист, маркетолог, писатель, учитель, студент или любознательный энтузиаст — здесь найдётся полезная информация.
+          Надеемся, что материал будет интересным и увлекательным. Поехали!
+        </p>
+        <p class="module-vk-note">
+          Вопросы и обсуждения — в <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">группе ВКонтакте Фиджитал Центра</a>.
+        </p>
+      </div>
+
+      <section class="module-lessons" aria-labelledby="module-lessons-heading">
+        <h2 id="module-lessons-heading" class="module-lessons-title">Уроки модуля</h2>
+        <ol class="module-lesson-list">
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-1.html">
+              <span class="module-lesson-num">01</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Введение в ChatGPT</span>
+                <span class="module-lesson-desc">Что такое ChatGPT, версии GPT, отличие от Google, возможности и сферы применения</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-2.html">
+              <span class="module-lesson-num">02</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Доступ к ChatGPT в России</span>
+                <span class="module-lesson-desc">VPN, виртуальные номера, сторонние сервисы — с осторожностью к данным</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-3.html">
+              <span class="module-lesson-num">03</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Промпты и общение с ИИ</span>
+                <span class="module-lesson-desc">Структура промпта, prompt-engineering, кейс и практическое задание</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-4.html">
+              <span class="module-lesson-num">04</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Параметры моделей</span>
+                <span class="module-lesson-desc">Токены, температура, top_p, штрафы, контекст — примеры и задание</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-5.html">
+              <span class="module-lesson-num">05</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Playground и платформы</span>
+                <span class="module-lesson-desc">Официальный Playground, агрегаторы, Telegram-боты — на что смотреть</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="module-lesson-card module-lesson-card--active" href="lesson-6.html">
+              <span class="module-lesson-num">06</span>
+              <span class="module-lesson-text">
+                <span class="module-lesson-name">Плагины и API</span>
+                <span class="module-lesson-desc">Плагины OpenAI, дополнения к таблицам, программный доступ</span>
+              </span>
+            </a>
+          </li>
+        </ol>
+        <p style="margin-top: 1.25rem;">
+          <a class="module-lesson-card module-lesson-card--active" href="review.html" style="display: flex; text-decoration: none;">
+            <span class="module-lesson-num">✓</span>
+            <span class="module-lesson-text">
+              <span class="module-lesson-name">Самопроверка и заключение</span>
+              <span class="module-lesson-desc">Закрепление материала и итоги модуля</span>
+            </span>
+          </a>
+        </p>
+      </section>
+
+      <p class="module-back">
+        <a class="btn btn-ghost" href="../../index.html">← На главную</a>
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

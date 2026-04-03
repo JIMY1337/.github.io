@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Урок 4. Параметры моделей — Модуль 1 — Фиджитал Центр</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body class="lesson-page">
+  <div class="ambient" aria-hidden="true">
+    <div class="ambient-sweep"></div>
+    <div class="ambient-orb ambient-orb--1"></div>
+    <div class="ambient-orb ambient-orb--2"></div>
+    <div class="ambient-stars"></div>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a href="../../index.html" class="logo">
+      <img class="logo-img" src="../../assets/logo.png" alt="Фиджитал Центр Архангельской области" />
+    </a>
+    <button type="button" class="nav-toggle" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav">
+      <a href="../../index.html">Главная</a>
+      <a href="index.html">Модуль 1</a>
+      <a href="lesson-4.html" aria-current="page">Урок 4</a>
+    </nav>
+  </header>
+
+  <main class="lesson-main">
+    <nav class="breadcrumb" aria-label="Навигация">
+      <a href="../../index.html">Главная</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <a href="index.html">Модуль 1</a>
+      <span class="breadcrumb-sep" aria-hidden="true">/</span>
+      <span class="breadcrumb-current">Урок 4</span>
+    </nav>
+
+    <article class="lesson-article">
+      <header class="lesson-header">
+        <p class="lesson-meta">Модуль 1 · Урок 4 из 6</p>
+        <h1 class="lesson-title">Параметры моделей</h1>
+        <p class="lesson-intro">
+          Токены, температура, top_p, штрафы за повторы, длина контекста — разберём, что это и как на практике меняет ответы ChatGPT.
+        </p>
+      </header>
+
+      <div class="lesson-body">
+        <h2>Описание параметров</h2>
+        <ul class="lesson-list">
+          <li>
+            <strong>Токены:</strong> минимальные единицы текста для модели — целые слова, части слов, знаки препинания, эмодзи.
+            <aside class="lesson-callout lesson-callout--info" role="note" style="margin-top: 0.75rem;">
+              <p>
+                Ориентир: в русском один токен — примерно 2 символа без пробелов, в английском — около 4.
+                Число токенов во входе и ответе влияет на скорость, стоимость (если платный API) и лимиты.
+              </p>
+            </aside>
+          </li>
+          <li><strong>Температура:</strong> случайность выхода. Выше (ближе к 1) — креативнее и непредсказуемее; ниже (к 0) — строже и ровнее. Слишком высокая температура может дать «шум».</li>
+          <li><strong>Top_p (nucleus sampling):</strong> отбор следующего токена по накопленной вероятности. 1 — шире выбор; близко к 0 — только самые вероятные варианты.</li>
+          <li><strong>Frequency penalty:</strong> штраф за повторение одних и тех же слов — выше значение снижает повторы.</li>
+          <li><strong>Presence penalty:</strong> поощрение новых тем и формулировок по сравнению с уже сказанным в контексте.</li>
+          <li><strong>Длина контекста:</strong> сколько предыдущего текста модель «держит в голове»; больше контекст — больше опоры, но дольше обработка и выше расход токенов.</li>
+        </ul>
+
+        <h2>Практика: температура</h2>
+        <p>Запрос: статья про будущее ИИ.</p>
+        <p><strong>Температура 0.2</strong> — ответ более предсказуемый и «академичный»:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FeZAyuECzvps5EcrXT0Lu%2Fimage.png?alt=media&token=e5c6968b-931d-43b5-abf8-2c828fd52d30" alt="Ответ при низкой температуре" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p><strong>Температура 1.2</strong> — оригинальнее, но могут появиться странные формулировки:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FLWAERRTBSPDJl9CTnV2t%2Fimage.png?alt=media&token=c8fee1e4-a6b7-4aee-9ef2-204256bce9ab" alt="Ответ при высокой температуре" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>Кейс: заголовки для Habr</h2>
+        <p>Запрос: «Напиши 5 вовлекающих заголовков на Habr для статьи-обзора новой нейросети».</p>
+        <p>Температура <strong>0.7</strong>, top_p <strong>0.8</strong>:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2Fv6HdoFz7tctMoFsm9Qhz%2Fimage.png?alt=media&token=d0c83282-1f0f-4bd0-8b2e-11374676f9f7" alt="Заголовки при T=0.7" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Температура <strong>0.3</strong>, top_p <strong>0.5</strong>:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2F97i0RobdK2NFgrSrKfHP%2Fimage.png?alt=media&token=84884900-b526-4d3a-879b-bf85489a50ae" alt="Заголовки при T=0.3" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p>Тот же запрос с <strong>Frequency penalty 1.0</strong> и <strong>Presence penalty 1.0</strong>:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FDw9xl0LBQYYxoCC2lc1s%2Fimage.png?alt=media&token=d6e7ed1a-70fb-4c86-8132-d97bffb9088f" alt="Заголовки со штрафами" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+
+        <h2>Длина контекста</h2>
+        <p>Берём один заголовок и просим написать статью. Сравниваем лимит <strong>245</strong> и <strong>1223</strong> токенов.</p>
+        <p><strong>245 токенов</strong> — текст часто обрывается:</p>
+        <figure class="lesson-figure">
+          <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FrrSPm0Bxng2cmc8sJXog%2Fimage.png?alt=media&token=222e7f08-46ed-4a67-bdd4-d6752bdff15b" alt="Короткий лимит контекста" width="800" height="450" loading="lazy" decoding="async" />
+        </figure>
+        <p><strong>1223 токена</strong> — развёрнутее повествование и выводы:</p>
+        <div class="lesson-figure-row">
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FwOXRnS3Kz7xo245C2eDA%2Fimage.png?alt=media&token=89c04c62-9e19-4bd2-8437-6d439467ff44" alt="Длинный лимит — часть 1" width="800" height="450" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="lesson-figure">
+            <img src="https://113300735-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FwImEff4lsN1NRsCNByAQ%2Fuploads%2FqVhEVyDdxkRd267xrBCc%2Fimage.png?alt=media&token=3d069617-8c8f-4a50-99f0-413f3a6c430b" alt="Длинный лимит — часть 2" width="800" height="450" loading="lazy" decoding="async" />
+          </figure>
+        </div>
+
+        <aside class="lesson-callout lesson-callout--success" role="note">
+          <p>Записывайте наблюдения: так быстрее вырабатывается интуиция по параметрам. Далее — практическое задание.</p>
+        </aside>
+
+        <section class="lesson-practice lesson-body" style="margin-top: 2rem; border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem;">
+          <h2>Практическое задание</h2>
+          <p><strong>Задача:</strong> поэкспериментировать с параметрами и увидеть влияние на ответы.</p>
+          <ol class="lesson-list">
+            <li>Сделайте несколько запросов, меняя температуру и top_p; зафиксируйте отличия.</li>
+            <li>Поэкспериментируйте с Frequency penalty и Presence penalty — как меняется разнообразие формулировок.</li>
+            <li>Сравните запросы с большим и малым лимитом токенов: время ответа и полнота текста.</li>
+          </ol>
+        </section>
+
+        <nav class="lesson-pager" aria-label="Навигация по урокам">
+          <a class="btn btn-ghost" href="lesson-3.html">← Урок 3</a>
+          <a class="btn btn-primary" href="lesson-5.html">Урок 5 →</a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Фиджитал Центр Архангельской области</strong> · <a href="https://vk.com/phygitalcenter29" rel="noopener noreferrer" target="_blank">Мы ВКонтакте</a></p>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>
